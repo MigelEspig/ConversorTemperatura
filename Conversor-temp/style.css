@@ -1,0 +1,210 @@
+body {
+    background-color: #0d1b2a; /* azul bem escuro */
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    color: #f0f4f8; /* texto claro */
+}
+
+.header-bar {
+    font-family: "Comic Relief", system-ui;
+    color: #ffffff;
+    background: #1b263b; /* azul médio escuro */
+    padding: 20px;
+    width: 100vw;
+    margin: auto;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.6);
+    text-transform: uppercase;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 0;
+}
+
+.block {
+    font-family: "Comic Relief", system-ui;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    border: 2px solid #415a77;
+    border-radius: 20px; /* mais arredondado */
+    padding: 20px;
+    width: 420px;
+    text-align: center;
+    background-color: #1e2a47; /* azul mais forte */
+    color: #f0f4f8;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+.block label {
+    flex: 1 1 100%;
+    text-align: left;
+    font-weight: bold;
+}
+
+.block input,
+.block select {
+    flex: 1 1 100%;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #778da9;
+    font-size: 1rem;
+    background: #e0e6ed;
+    color: #0d1b2a;
+}
+
+/* Botão */
+.button-container button {
+    background: #415a77;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-family: "Comic Relief", system-ui;
+    transition: background 0.3s ease;
+}
+
+.button-container button:hover {
+    background: #274060;
+}
+
+.popup-content {
+    background: #1e2a47;
+    padding: 25px 30px;
+    border-radius: 20px;
+    width: 380px;
+    max-width: 95%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+    font-family: "Comic Relief", system-ui;
+    color: #f0f4f8;
+    text-align: center;
+    position: relative;
+    animation: fadeIn 0.4s ease; /* animação suave */
+}
+
+.popup-content h2 {
+    margin-top: 0;
+    font-size: 1.6rem;
+    color: #4cc9f0; /* azul claro de destaque */
+    text-transform: uppercase;
+}
+
+/* Tabela bonitinha */
+.popup-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.popup-content th,
+.popup-content td {
+    border: 1px solid #415a77;
+    padding: 10px 12px;
+    font-size: 1rem;
+}
+
+.popup-content th {
+    background-color: #415a77;
+    color: #ffffff;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.popup-content tr:nth-child(even) {
+    background-color: #243b55; /* alterna cor das linhas */
+}
+
+.popup-content tr:nth-child(odd) {
+    background-color: #1b2d44;
+}
+
+/* Botão fechar */
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 1.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: #ccc;
+    transition: color 0.3s ease;
+}
+
+.close:hover {
+    color: #4cc9f0;
+}
+
+/* Centralização do popup */
+#popup {
+    display: none; /* escondido por padrão */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* animação suave */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+#popup {
+    display: none; /* escondido por padrão */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;    /* centraliza horizontalmente */
+    align-items: center;        /* centraliza verticalmente */
+    z-index: 1000;
+}
+
+#popupImagem {
+    display: none; /* escondido por padrão */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#popupImagem .popup-content {
+    background: #1e2a47;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    color: #f0f4f8;
+    animation: fadeIn 0.4s ease;
+}
+
+#popupImagem h2 {
+    color: #4cc9f0;
+    margin-bottom: 15px;
+}
+
+#popupImagem img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
